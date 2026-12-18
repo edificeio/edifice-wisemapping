@@ -4,4 +4,4 @@
 
 ## Usage
 
-Check out the examples located in `test/playground` for some hints on high level usage. You can browse them by running `yarn playground`.
+For examples of high level usage, browse the Storybook stories (`storybook/` folder) by running `yarn storybook`.

@@ -9,11 +9,12 @@
 
 WiseMapping Frond End is part of the [MindMap Open Source Project](http://www.wisemapping.org). The first release of WiseMapping was in 2010 and there was not mayor update on the architecture. In 2021, a major change started with the goal to provide a visual and technology refresh of the project.
 
-WiseMapping Front extracts all the UI related aspects in this repository. You will find three major modules:
+WiseMapping Front extracts all the UI related aspects in this repository. You will find the following modules:
 
 - Web2D: Lighway abstraction over SVG for chart renderding.
 - Mindplot: Pure vanilla ES6 classes responsible for providing mindmap rendering and edition capabilities.
-- Webapp: REACT application that encompass the whole midnmap edition experience.
+- Editor: React editor that encompasses the whole mindmap edition experience (`packages/editor`).
+- Core-js: shared utilities (`packages/core-js`).
 
 ## Getting started
 
@@ -22,7 +23,6 @@ Make sure you have NodeJs installed (version compatible with `package.json` engi
 ```
 nvm use
 yarn install
-yarn bootstrap
 ```
 
 Please refer to each package's Readme.md for anything specific to the package.
@@ -50,8 +50,9 @@ You can run these for all packages by running it from the root folder. Alternati
 
 > start a devServer with some browsable examples
 
-`yarn playground --scope @edifice-wisemapping/web2d`
-`yarn playground --scope @edifice-wisemapping/mindplot`
+`yarn playground` (only `@edifice-wisemapping/editor` defines it)
+
+Web2D and Mindplot have no playground : use their Storybook instead (`yarn storybook` in `packages/web2d` or `packages/mindplot`).
 
 ## test
 

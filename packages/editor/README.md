@@ -21,6 +21,6 @@ This is a work in progress and for now mindplot needs to be instantiated using t
 
 ## i18n
 
-Messages are translated in the `lang` folder, and then compiled to `src/compiled-lang` using the following command:
+Messages are translated in the `lang` folder, and then compiled to `src/compiled-lang` using the following command (it compiles every language: es, en, fr, de, zh, ru):
 
-    yarn compile lang/de.json --ast --out-file src/compiled-lang/de.json
+    yarn i18n:compile

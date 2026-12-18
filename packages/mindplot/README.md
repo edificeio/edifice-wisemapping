@@ -75,4 +75,4 @@ const App = ()=>{
 }
 ```
 
-Check out the examples located in `test/playground/map-render/js` for some hints on high level usage. You can browse them by running `yarn playground`.
+For examples of high level usage, browse the Storybook stories by running `yarn storybook` (or `yarn dev` for the webpack dev server).
